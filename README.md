@@ -30,11 +30,11 @@ This project builds and compares three classification models **from scratch** (N
 
 We use the **Kaggle College Basketball 2009–2021 + NBA Advanced Stats** dataset, which contains per-season statistics for NCAA Division I players along with their NBA draft outcomes.
 
-| Split      | Seasons     |   Rows |
-| ---------- | ----------- | -----: |
-| Train      | 2009 – 2017 | 16,846 |
-| Validation | 2018 – 2019 |  3,643 |
-| Test       | 2020 – 2021 |  4,956 |
+| Split      |   Seasons   |   Rows |
+| :--------- | :---------: | -----: |
+| Train      | 2009 – 2018 | 16,846 |
+| Validation | 2019 – 2020 |  3,643 |
+| Test       |    2021     |  4,956 |
 
 **Features:** 63 numeric columns (points, rebounds, assists, shooting percentages, advanced stats such as BPM, usage rate, recruiting rank, height, etc.) plus 3 categorical columns (team, conference, role/position).
 
@@ -177,13 +177,13 @@ Each model has a **Jupyter notebook** as the primary entrypoint for training, ex
 
 #### Jupyter Notebooks (Primary)
 
-| Model | Notebook |
-|-------|----------|
-| Logistic Regression | `logistice regression.ipynb` |
-| MLP | `mlp_from_scratch.ipynb` |
-| KNN | `KNN_experiments.ipynb` |
-| Data Preprocessing | `Data processing.ipynb` |
-| EDA & Visualizations | `Final_Project_EDA.ipynb` |
+| Model                | Notebook                     |
+| -------------------- | ---------------------------- |
+| Logistic Regression  | `logistice regression.ipynb` |
+| MLP                  | `mlp_from_scratch.ipynb`     |
+| KNN                  | `KNN_experiments.ipynb`      |
+| Data Preprocessing   | `Data processing.ipynb`      |
+| EDA & Visualizations | `Final_Project_EDA.ipynb`    |
 
 ```bash
 # Open any notebook
