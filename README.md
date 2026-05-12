@@ -147,7 +147,7 @@ An interactive web app for exploring predictions, data, and model performance.
 | --------------------- | ------------------------------------------------------------------------------------- |
 | **Home**              | Project overview and model performance summary                                        |
 | **Data Overview**     | Class distributions, stat profiles by draft class, conference & recruiting breakdowns |
-| **Draft Projection**  | Search any player from the 2020–2021 test set and see the MLP's prediction            |
+| **Draft Projection**  | Search any player from the 2021 test set and see the MLP's prediction                 |
 | **What-if Simulator** | Design a hypothetical prospect — adjust stats with sliders and run a live prediction  |
 | **Model Evaluation**  | Confusion matrices, per-class metrics, MLP training curves, probability distributions |
 
